@@ -1,0 +1,181 @@
+{
+  "project": "CareerPulse \u2013 Global Job Market Intelligence",
+  "synthetic": true,
+  "jobs": 4000,
+  "median_salary_usd": 67926,
+  "remote_pct": 56.2,
+  "junior_pct": 29.9,
+  "by_role": {
+    "ML Engineer": {
+      "jobs": 516,
+      "median_salary_usd": 105680,
+      "avg_applicants": 386
+    },
+    "Data Engineer": {
+      "jobs": 512,
+      "median_salary_usd": 93017,
+      "avg_applicants": 398
+    },
+    "Data Scientist": {
+      "jobs": 511,
+      "median_salary_usd": 79004,
+      "avg_applicants": 401
+    },
+    "Reporting Analyst": {
+      "jobs": 507,
+      "median_salary_usd": 48823,
+      "avg_applicants": 411
+    },
+    "Product Analyst": {
+      "jobs": 500,
+      "median_salary_usd": 67890,
+      "avg_applicants": 407
+    },
+    "BI Analyst": {
+      "jobs": 485,
+      "median_salary_usd": 53774,
+      "avg_applicants": 426
+    },
+    "Data Analyst": {
+      "jobs": 485,
+      "median_salary_usd": 45808,
+      "avg_applicants": 399
+    },
+    "Business Analyst": {
+      "jobs": 484,
+      "median_salary_usd": 64993,
+      "avg_applicants": 407
+    }
+  },
+  "by_country": {
+    "Kenya": {
+      "jobs": 475,
+      "median_salary_usd": 39654,
+      "avg_applicants": 401
+    },
+    "Nigeria": {
+      "jobs": 464,
+      "median_salary_usd": 30681,
+      "avg_applicants": 391
+    },
+    "United Kingdom": {
+      "jobs": 463,
+      "median_salary_usd": 83956,
+      "avg_applicants": 397
+    },
+    "Germany": {
+      "jobs": 451,
+      "median_salary_usd": 93586,
+      "avg_applicants": 414
+    },
+    "United States": {
+      "jobs": 450,
+      "median_salary_usd": 126741,
+      "avg_applicants": 396
+    },
+    "India": {
+      "jobs": 447,
+      "median_salary_usd": 42744,
+      "avg_applicants": 421
+    },
+    "South Africa": {
+      "jobs": 424,
+      "median_salary_usd": 59185,
+      "avg_applicants": 411
+    },
+    "Remote Worldwide": {
+      "jobs": 418,
+      "median_salary_usd": 79584,
+      "avg_applicants": 399
+    },
+    "Canada": {
+      "jobs": 408,
+      "median_salary_usd": 99943,
+      "avg_applicants": 409
+    }
+  },
+  "by_level": {
+    "Mid": {
+      "jobs": 1616,
+      "median_salary_usd": 70013,
+      "avg_applicants": 398
+    },
+    "Junior": {
+      "jobs": 1195,
+      "median_salary_usd": 43516,
+      "avg_applicants": 408
+    },
+    "Senior": {
+      "jobs": 869,
+      "median_salary_usd": 99176,
+      "avg_applicants": 410
+    },
+    "Lead": {
+      "jobs": 320,
+      "median_salary_usd": 124086,
+      "avg_applicants": 404
+    }
+  },
+  "top_skills": [
+    {
+      "skill": "SQL",
+      "jobs": 2464,
+      "median_salary_usd": 59133
+    },
+    {
+      "skill": "Excel",
+      "jobs": 2395,
+      "median_salary_usd": 58311
+    },
+    {
+      "skill": "Statistics",
+      "jobs": 1525,
+      "median_salary_usd": 68782
+    },
+    {
+      "skill": "dbt",
+      "jobs": 1524,
+      "median_salary_usd": 67194
+    },
+    {
+      "skill": "Tableau",
+      "jobs": 1522,
+      "median_salary_usd": 68315
+    },
+    {
+      "skill": "Power BI",
+      "jobs": 1508,
+      "median_salary_usd": 68532
+    },
+    {
+      "skill": "Airflow",
+      "jobs": 1501,
+      "median_salary_usd": 65693
+    },
+    {
+      "skill": "Python",
+      "jobs": 1484,
+      "median_salary_usd": 68914
+    },
+    {
+      "skill": "Spark",
+      "jobs": 1481,
+      "median_salary_usd": 67424
+    },
+    {
+      "skill": "Machine Learning",
+      "jobs": 1477,
+      "median_salary_usd": 66882
+    },
+    {
+      "skill": "AWS",
+      "jobs": 1475,
+      "median_salary_usd": 67037
+    },
+    {
+      "skill": "Snowflake",
+      "jobs": 1466,
+      "median_salary_usd": 67917
+    }
+  ]
+}
