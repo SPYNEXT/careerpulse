@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CareerPulse</title>
+<style>body{font-family:system-ui,Arial;margin:0;background:#f1f5f9}header{background:linear-gradient(135deg,#6d28d9,#0369a1);color:#fff;padding:28px}main{max-width:1000px;margin:auto;padding:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 10px #0001}.big{font-size:26px;font-weight:800;color:#6d28d9}.bar{height:22px;background:#7c3aed;border-radius:6px;margin:4px 0 12px}</style></head>
+<body><header><h1>CareerPulse</h1><p>Global Job Market Intelligence · Synthetic data · By Yashim Ibrahim</p></header><main>
+<section class="grid"><div class="card"><div class="big">4,000</div>Jobs</div>
+<div class="card"><div class="big">$67,926</div>Median salary</div>
+<div class="card"><div class="big">56.2%</div>Remote</div>
+<div class="card"><div class="big">29.9%</div>Junior</div>
+<div class="card"><div class="big">SQL</div>Top skill</div></section>
+<section class="card" style="margin-top:16px"><h2>Jobs by Role</h2><div id="roles"></div></section>
+<section class="card" style="margin-top:16px"><h2>Top Skills</h2><div id="skills"></div></section>
+<p><a href="https://github.com/SPYNEXT/careerpulse">GitHub code & data</a></p></main>
+<script>const roles={"ML Engineer": {"jobs": 516, "median_salary_usd": 105680, "avg_applicants": 386}, "Data Engineer": {"jobs": 512, "median_salary_usd": 93017, "avg_applicants": 398}, "Data Scientist": {"jobs": 511, "median_salary_usd": 79004, "avg_applicants": 401}, "Reporting Analyst": {"jobs": 507, "median_salary_usd": 48823, "avg_applicants": 411}, "Product Analyst": {"jobs": 500, "median_salary_usd": 67890, "avg_applicants": 407}, "BI Analyst": {"jobs": 485, "median_salary_usd": 53774, "avg_applicants": 426}, "Data Analyst": {"jobs": 485, "median_salary_usd": 45808, "avg_applicants": 399}, "Business Analyst": {"jobs": 484, "median_salary_usd": 64993, "avg_applicants": 407}};let mx=Math.max(...Object.values(roles).map(v=>v.jobs));
+document.getElementById('roles').innerHTML=Object.entries(roles).map(([k,v])=>`<div>${k} — ${v.jobs} jobs · median $${v.median_salary_usd.toLocaleString()}</div><div class="bar" style="width:${v.jobs/mx*100}%"></div>`).join('');
+const sk=[{"skill": "SQL", "jobs": 2464, "median_salary_usd": 59133}, {"skill": "Excel", "jobs": 2395, "median_salary_usd": 58311}, {"skill": "Statistics", "jobs": 1525, "median_salary_usd": 68782}, {"skill": "dbt", "jobs": 1524, "median_salary_usd": 67194}, {"skill": "Tableau", "jobs": 1522, "median_salary_usd": 68315}, {"skill": "Power BI", "jobs": 1508, "median_salary_usd": 68532}, {"skill": "Airflow", "jobs": 1501, "median_salary_usd": 65693}, {"skill": "Python", "jobs": 1484, "median_salary_usd": 68914}];mx=Math.max(...sk.map(v=>v.jobs));
+document.getElementById('skills').innerHTML=sk.map(v=>`<div>${v.skill} — ${v.jobs} jobs</div><div class="bar" style="width:${v.jobs/mx*100}%"></div>`).join('');</script></body></html>
